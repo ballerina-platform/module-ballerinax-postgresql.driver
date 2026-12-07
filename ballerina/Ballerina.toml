@@ -1,13 +1,13 @@
 [package]
 org = "ballerinax"
 name = "postgresql.driver"
-version = "1.7.0"
+version = "1.8.0"
 authors = ["Ballerina"]
 keywords = ["Vendor/PostgreSQL", "Area/Database", "Type/Driver"]
 repository = "https://github.com/ballerina-platform/module-ballerinax-postgresql.driver"
 icon = "icon.png"
 license = ["Apache-2.0"]
-distribution = "2201.11.0"
+distribution = "2201.12.0"
 
 [platform.java21]
 graalvmCompatible = true
@@ -21,5 +21,5 @@ path = "./lib/postgresql-42.7.13.jar"
 [[platform.java21.dependency]]
 groupId = "io.ballerina.stdlib"
 artifactId = "postgresql.driver-native"
-version = "1.7.0"
-path = "../native/build/libs/postgresql.driver-native-1.7.0.jar"
+version = "1.8.0"
+path = "../native/build/libs/postgresql.driver-native-1.8.0-SNAPSHOT.jar"
